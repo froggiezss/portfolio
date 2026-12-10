@@ -1,0 +1,567 @@
+/* FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Redaction+50:ital,wght@0,400;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Redaction+50:ital,wght@0,400;0,700;1,400&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Redaction+50:ital,wght@0,400;0,700;1,400&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Redaction+70:ital,wght@0,400;0,700;1,400&display=swap');
+
+
+/* 
+=====================================================================================
+==================================== GENERAL WEB ====================================
+=====================================================================================
+*/
+
+
+/* 
+we can refer to these variables within root instead of the hex code. 
+*/
+:root {    
+    --base-color: white;
+    --text-color: #665687;
+    --light-green: #acfcd9;
+    --dark-purple: #190933;
+    --light-purple: #b084cc
+}
+
+
+
+
+/* 
+makes website easier to manipulate 
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* 
+font family -> what font the website will use. if the first font is unavailable, it'll use the other defined fonts instead.
+color       -> the color of the text
+*/
+html {
+    color: var(--text-color);
+}
+
+body {
+    padding: 1em;
+    background-color: var(--base-color);
+    transition: background-color 0.8s ease;
+}
+
+
+
+
+.header-bg {
+    background-color: var(--light-green);
+}
+
+
+
+/* 
+this is a class used to center any kind of text horizontally
+corresponds to any text that has ' class="center-text" '
+*/
+.center-text {
+  text-align: center;
+}
+
+
+
+/* 
+margin  -> the space between the edges of the screen.
+min     -> makes it so it can grow to 1000 pixels but never go wider than screen size.
+*/
+nav {
+    font-family: 'Redaction 50';
+    margin: 1em 0 3em 0;
+    width: min(1000px, 100%);
+}
+/* 
+display         -> flexbox container. it's how an element behaves (fills space and sits near other elements) on a webpage
+align-items     -> how an element inside a flexbox container is lined up vertically
+list-style-type -> changes/removes bullet points next to listed items
+gap             -> the space between each link
+*/ 
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    gap: 2em;
+}
+/* 
+normal link style
+
+text-decoration -> changes/removes the line under the text link
+transition      -> creates a transition effect for everything under nav tag
+*/
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    transition: text-shadow 0.2s ease;
+    font-size: 19px;
+}
+/* 
+hover effect
+*/
+nav a:hover {
+    text-shadow: 1px 0 0 var(--text-color); 
+}
+
+
+
+/* 
+=====================================================================================
+======================================= HOME ========================================
+=====================================================================================
+*/
+
+
+.name {
+    font-family: 'Tiny5 Duo';
+    font-size: xx-large;
+}
+.occupation {
+    font-family: 'Redaction 70';
+    font-size: xx-large;
+    margin-bottom: 30px;
+}
+
+
+
+
+/* 
+welcome text animation
+*/
+.welcome-text {
+    font-family: 'Tiny5 Duo';
+    font-size: xxx-large;
+}
+.welcome-text span {
+    line-height: 4;
+    display: inline-block;
+    animation: fadeIn 1s ease-in, bounce 2s linear infinite;
+}
+
+@keyframes fadeIn {
+     0% {
+        opacity: 0; /* invisible */
+    }
+    
+    100% {
+        opacity: 1; /* fully visible */
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    
+    50% {
+        transform: translateY(-15px)
+    }
+}
+/* 
+staggering the animation
+*/
+.welcome-text span:nth-child(1) {
+    animation-delay: 0s,0s;
+}
+.welcome-text span:nth-child(2) {
+    animation-delay: 0s, 0.1s;
+}
+.welcome-text span:nth-child(3) {
+    animation-delay: 0s, 0.2s;
+}
+.welcome-text span:nth-child(4) {
+    animation-delay: 0s, 0.3s;
+}
+.welcome-text span:nth-child(5) {
+    animation-delay: 0s, 0.4s;
+}
+.welcome-text span:nth-child(6) {
+    animation-delay: 0s, 0.5s;
+}
+.welcome-text span:nth-child(7) {
+    animation-delay: 0s, 0.6s;
+}
+.welcome-text span:nth-child(8) {
+    animation-delay: 0s, 0.7s;
+}
+
+
+/* I am an editor who makes cool stuff text fade in */
+.cool-text {
+    font-family: 'Redaction 70';
+    opacity: 0;
+    margin-bottom: 40px;
+    animation: fadeIn 1.2s ease forwards;
+    animation-delay: 1.2s;
+    font-size: 23px;
+}
+
+
+/* star images */
+
+.star-container {
+    display: inline-block;
+}
+
+.star {
+    display: block;
+    transform-origin: center center;
+    animation: fadeIn 1s ease-in;
+}
+
+/* JavaScript adds this class when hovered */
+.star.spin {
+    animation: spin 2s cubic-bezier(0.15, 0.8, 0.3, 1) forwards;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    
+    to {
+        transform: rotate(720deg);
+    }
+}
+
+
+/* 
+=====================================================================================
+===================================== PLEASURE ======================================
+=====================================================================================
+*/
+
+.beginning-text {
+    font-family: 'Tiny5 Duo';
+    font-size: xxx-large;
+    line-height: 4;
+    animation: fadeIn 1s ease-in forwards;
+}
+
+.beginning-text span {
+    display: inline-block;
+    animation: bounce2 2s linear infinite reverse;
+}
+
+@keyframes bounce2 {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    
+    32% {
+        transform: translateY(-18px)
+    }
+
+    65% {
+        transform: translateY(0);
+    }
+}
+
+.beginning-text span:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.beginning-text span:nth-child(2) {
+    animation-delay: -0.2s;
+}
+
+.beginning-text span:nth-child(3) {
+    animation-delay: -0.4s;
+}
+
+
+/* 
+defining different vimeo aspect ratios
+*/
+.video-16-9 {
+    aspect-ratio: 16 / 9;
+}
+
+.video-4-3 {
+    aspect-ratio: 4 / 3;
+}
+
+.video-1-1 {
+    aspect-ratio: 1 / 1;
+}
+
+.video-4-5 {
+    aspect-ratio: 4 / 5;
+}
+
+.video-9-16 {
+    aspect-ratio: 9 / 16;
+}
+
+
+/* 
+vimeo videos that have text descriptions to the right of it
+
+flex-direction  -> swaps text and video so the video is on the left and text on the right
+justify-content -> keeps container anchored to the left
+*/
+.RIGHT-PROJECT {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    justify-content: flex-start;
+
+    width: 100%;
+    margin-top: 50px;
+    padding: 90px 40px 0 130px; 
+    gap: 40px;
+
+    opacity: 0;
+    transition: 1.2s ease;
+    /* animation: fadeIn 1s ease-in forwards;
+    animation-delay: 1s; */
+}
+
+.RIGHT-PROJECT--visible {
+    opacity: 1;
+}
+
+/* 
+flex-shrink -> prevents video from getting squished by long text
+*/
+.right-vimeo-container {
+    position: relative;
+    width: 40vw;
+    flex-shrink: 0;
+    overflow: visible;
+}
+
+.right-vimeo-container:hover .year {
+    opacity: 1;
+    transform: translateY(-80%);
+}
+
+/* 
+z-index: 2 -> keeps video on top of the text "2016"
+*/
+.right-vimeo-container iframe {
+    position: relative;
+    z-index: 2;
+    width: 40vw;  
+    height: auto;
+    /* max-height: 40vh; */
+    display: block;
+    border: none;
+    aspect-ratio: inherit;
+    background-color: var(--base-color);
+}
+
+/* 
+z-index: 1 -> places text behind video
+*/
+.year {
+    font-family: 'Tiny5 Duo';
+    font-size: xxx-large;
+
+    position: absolute;
+    top: -10px;
+    left: 10px;
+    z-index: 1;
+
+    opacity: 0;
+    transform: translateY(0);
+    pointer-events: none;
+
+    transition: transform 0.5s ease-out, opacity 0.4s ease;
+}
+
+
+
+
+/* 
+these are defining the attributes for the description, which includes:
+- container where the text resides in
+- title
+- role
+- description
+*/
+.right-text-container {
+    flex: 1;
+}
+
+.right-vimeo-title {
+    font-family: 'Tiny5 Duo';
+    font-size: xxx-large;
+}
+
+.right-vimeo-role {
+    font-family: 'Redaction 70';
+    font-size: xx-large;
+}
+
+.right-vimeo-description {
+    font-family: 'Redaction 70';
+    font-size: large;
+    margin-top: 40px;
+    letter-spacing: 0.5px;
+    line-height: 1.5;
+
+    max-width: 600px;
+    margin-right: auto;
+}
+
+
+/* 
+flex-direction  -> swaps text and video so the video is on the left and text on the right
+justify-content -> keeps container anchored to the left
+gap             -> the gap between the video and the text
+*/
+.LEFT-PROJECT {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+
+    width: 100%;
+    margin-top: 50px;
+    padding: 90px 40px 0 130px; 
+    gap: 40px;
+
+    opacity: 0;
+    transition: 1.2s ease;
+    /* animation: fadeIn 1s ease-in forwards;
+    animation-delay: 1s; */
+}
+
+.LEFT-PROJECT--visible {
+    opacity: 1;
+}
+
+/* 
+flex-shrink -> prevents video from getting squished by long text
+*/
+.left-vimeo-container {
+    position: relative;
+    right: 80px;
+    width: 40vw;
+    height: auto;
+    /* max-height: 40vh; */
+    flex-shrink: 0;
+    overflow: visible;
+}
+
+.left-vimeo-container:hover .year {
+    opacity: 1;
+    transform: translateY(-80%);
+}
+
+/* 
+z-index: 2 -> keeps video on top of the text "2016"
+*/
+.left-vimeo-container iframe {
+    position: relative;
+    z-index: 2;
+    width: 40vw;
+    height: auto;
+    display: block;
+    border: none;
+    aspect-ratio: inherit;
+    background-color: var(--base-color);
+}
+
+/* 
+z-index: 1 -> places text behind video
+*/
+.year {
+    font-family: 'Tiny5 Duo';
+    font-size: xxx-large;
+
+    position: absolute;
+    top: -10px;
+    left: 10px;
+    z-index: 1;
+
+    opacity: 0;
+    transform: translateY(0);
+
+    transition: transform 0.5s ease-out, opacity 0.4s ease;
+}
+
+/* 
+vimeo videos that are on the left of the text description 
+*/
+.LEFT-PROJECT .year {
+    right: 1%;
+    left: auto;
+}
+
+.left-text-container {
+    flex: 1;
+    text-align: right;
+    position: relative;
+    left: -80px;
+}
+
+.left-vimeo-title {
+    font-family: 'Tiny5 Duo';
+    font-size: xxx-large;
+}
+
+.left-vimeo-role {
+    font-family: 'Redaction 70';
+    font-size: xx-large;
+}
+
+.left-vimeo-description {
+    font-family: 'Redaction 70';
+    font-size: large;
+    margin-top: 40px;
+    letter-spacing: 0.5px;
+    line-height: 1.5;
+
+    max-width: 600px;
+    margin-left: auto;
+}
+
+
+
+/* 
+change in background color - light green
+*/
+.light-green-bg {
+    background-color: var(--light-green);
+    margin-top: -80px; 
+}
+
+
+/* 
+change in background color - dark indigo/purple
+*/
+.dark-purple-bg {
+    background-color: var(--dark-purple);
+    margin-top: -80px; 
+}
+
+.light-purple-bg {
+    background-color: var(--light-purple);
+    margin-top: -80px; 
+}
+
+/* 
+=====================================================================================
+======================================= RESUME ======================================
+=====================================================================================
+*/
+
+/* 
+display              -> flexbox container. it's how an element behaves (fills space and sits near other elements) on a webpage
+justify-content      -> centers image on webpage
+max-width and height -> ensures the image will never scale up but will scale down if it has to
+*/
+.resume-container {
+    display: flex;
+    justify-content: center;
+    max-width: 100%;
+    height: auto;
+    animation: fadeIn 1.2s ease-in forwards;
+}
+
+

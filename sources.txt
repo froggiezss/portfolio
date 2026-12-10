@@ -1,0 +1,32 @@
+RESOURCES USED TO LEARN CERTAIN THINGS:
+
+    how to begin my html document:
+    https://www.freecodecamp.org/news/basic-html5-template-boilerplate-code-example/ 
+
+    how to use the nav tag:
+    https://www.youtube.com/shorts/IgI9LmPRx-w
+
+    tutorial for building a website:
+    https://www.youtube.com/watch?v=ZPMtug9qExk
+
+    tutorial on how to change tabs: 
+    https://www.youtube.com/watch?v=mtXM87QMSi8
+
+    reference for images in html:
+    https://www.w3schools.com/html/html_images.asp
+
+    youtube tutorial on how to input image in html
+    https://www.youtube.com/watch?v=Hh_se2Zqsdk
+
+    how to center an image:
+    https://www.w3schools.com/css/css3_image_center.asp
+
+    clicking sound effects
+    https://sounds.spriters-resource.com/pc_computer/needystreameroverload/asset/566289/
+
+    how to fade in something upon scroll:
+    https://www.youtube.com/watch?v=0QLLgyqqf8w
+
+    how to change the background color of only a specific section:
+    https://stackoverflow.com/questions/53073683/how-to-change-color-of-a-specific-section-on-a-web-page
+
